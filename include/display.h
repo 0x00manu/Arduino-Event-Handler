@@ -5,7 +5,7 @@ class display
 private:
     /* data */
 public:
-    static void onWeight(int weight)
+    static void onWeight(int weight, float val)
     {
         Serial.print("Log weight: ");
         Serial.println(weight);

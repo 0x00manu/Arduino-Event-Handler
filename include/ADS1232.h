@@ -14,7 +14,7 @@
 #define ADS1232_H
 #include "Publisher.h"
 
-class ADS1232:public Publisher<int>
+class ADS1232:public Publisher<int,float>
 {
 	public:
 		ADS1232();		
